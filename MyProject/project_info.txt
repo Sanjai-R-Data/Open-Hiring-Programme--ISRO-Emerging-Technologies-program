@@ -1,0 +1,3 @@
+ISRO Week 1 Project
+Learning Python File Operations
+Practising file handling using Python
